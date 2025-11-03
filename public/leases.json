@@ -1,0 +1,92 @@
+[
+  {
+    "leaseId": "L001",
+    "customerName": "Ravi Kumar",
+    "assetType": "Medical Equipment",
+    "leaseAmount": 150000,
+    "status": "Active",
+    "startDate": "2024-03-15",
+    "endDate": "2025-03-14"
+  },
+  {
+    "leaseId": "L002",
+    "customerName": "Priya Sharma",
+    "assetType": "Construction Machinery",
+    "leaseAmount": 200000,
+    "status": "Closed",
+    "startDate": "2023-02-10",
+    "endDate": "2024-02-09"
+  },
+  {
+    "leaseId": "L003",
+    "customerName": "Arun Raj",
+    "assetType": "Office Furniture",
+    "leaseAmount": 95000,
+    "status": "Active",
+    "startDate": "2024-01-05",
+    "endDate": "2025-01-04"
+  },
+  {
+    "leaseId": "L004",
+    "customerName": "Divya Menon",
+    "assetType": "Computer Equipment",
+    "leaseAmount": 120000,
+    "status": "Closed",
+    "startDate": "2022-11-12",
+    "endDate": "2023-11-11"
+  },
+  {
+    "leaseId": "L005",
+    "customerName": "Karthik Subramanian",
+    "assetType": "Vehicles",
+    "leaseAmount": 250000,
+    "status": "Active",
+    "startDate": "2024-05-01",
+    "endDate": "2025-04-30"
+  },
+  {
+    "leaseId": "L006",
+    "customerName": "Sneha Reddy",
+    "assetType": "Audio Equipment",
+    "leaseAmount": 80000,
+    "status": "Closed",
+    "startDate": "2023-06-20",
+    "endDate": "2024-06-19"
+  },
+  {
+    "leaseId": "L007",
+    "customerName": "Vijay Kumar",
+    "assetType": "Printing Machine",
+    "leaseAmount": 175000,
+    "status": "Active",
+    "startDate": "2024-07-10",
+    "endDate": "2025-07-09"
+  },
+  {
+    "leaseId": "L008",
+    "customerName": "Anitha George",
+    "assetType": "Lab Instruments",
+    "leaseAmount": 210000,
+    "status": "Closed",
+    "startDate": "2022-12-25",
+    "endDate": "2023-12-24"
+  },
+  {
+    "leaseId": "L009",
+    "customerName": "Rahul Das",
+    "assetType": "Medical Scanner",
+    "leaseAmount": 310000,
+    "status": "Active",
+    "startDate": "2024-09-01",
+    "endDate": "2025-08-31"
+  },
+  {
+    "leaseId": "L010",
+    "customerName": "Meera Nair",
+    "assetType": "Industrial Tools",
+    "leaseAmount": 185000,
+    "status": "Closed",
+    "startDate": "2023-04-15",
+    "endDate": "2024-04-14"
+  }
+]
